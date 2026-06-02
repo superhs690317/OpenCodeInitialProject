@@ -1,0 +1,39 @@
+# OpenCode 工作區 .gitignore
+
+# OpenCode 本機設定（含 token、權限記錄，絕不上雲）
+.opencode/*
+# 但 skills/ 目錄是工作區規則定義，需要進版控
+!.opencode/skills/
+!.opencode/skills/**/*
+
+# 其他 AI agent 本機設定
+.codex/
+.claude/
+
+# 敏感資料
+.env
+*.key
+credentials.*
+*.pem
+*.pfx
+
+# OS / 同步暫存檔
+desktop.ini
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 日誌
+*.log
